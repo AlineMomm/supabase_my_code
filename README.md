@@ -1,6 +1,6 @@
 # App de Gerenciamento de Livros
 Um aplicativo Flutter completo para gerenciar sua biblioteca pessoal com autenticação em nuvem usando Supabase.
-
+# Funcionalidades
 - Autenticação Segura - Login e registro com Supabase Auth
 - Cadastro de Livros - Adicione livros com título, autor, datas e avaliação
 - Sistema de Avaliação - Classifique livros de 1 a 5 estrelas
